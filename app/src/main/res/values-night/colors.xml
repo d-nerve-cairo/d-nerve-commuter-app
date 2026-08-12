@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- D-Nerve Commuter App - colors.xml (Dark Mode) -->
+<resources>
+
+    <!-- ==================== Brand Colors ==================== -->
+
+    <!-- Primary - Blue (lighter for dark mode visibility) -->
+    <color name="primary">#42A5F5</color>
+    <color name="primary_dark">#1E88E5</color>
+    <color name="primary_light">#90CAF9</color>
+    <color name="primary_variant">#64B5F6</color>
+
+    <!-- Secondary - Teal (lighter for dark mode) -->
+    <color name="secondary">#4DB6AC</color>
+    <color name="secondary_dark">#26A69A</color>
+    <color name="secondary_light">#B2DFDB</color>
+    <color name="secondary_variant">#80CBC4</color>
+
+    <!-- ==================== Status Colors ==================== -->
+
+    <color name="success">#66BB6A</color>
+    <color name="success_light">#1B3A1B</color>
+    <color name="warning">#FFB74D</color>
+    <color name="warning_light">#3D2E14</color>
+    <color name="error">#EF5350</color>
+    <color name="error_dark">#E53935</color>
+    <color name="error_light">#EF9A9A</color>
+    <color name="error_background">#3D1A1A</color>
+
+    <!-- ==================== Backgrounds & Surfaces ==================== -->
+
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2D2D2D</color>
+    <color name="surface_elevated">#2D2D2D</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="bottom_sheet_background">#1E1E1E</color>
+    <color name="splash_background">@color/primary_dark</color>
+
+    <!-- ==================== Text Colors ==================== -->
+
+    <color name="text_primary">#ECECEC</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_tertiary">#808080</color>
+    <color name="text_hint">#808080</color>
+    <color name="text_disabled">#5E5E5E</color>
+    <color name="splash_text">#FFFFFF</color>
+
+    <!-- On-surface -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_surface">#ECECEC</color>
+    <color name="on_background">#ECECEC</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- ==================== Dividers & Borders ==================== -->
+
+    <color name="divider">#3D3D3D</color>
+    <color name="divider_light">#333333</color>
+    <color name="border">#3D3D3D</color>
+    <color name="disabled">#6E6E6E</color>
+
+    <!-- ==================== Input Fields ==================== -->
+
+    <color name="input_background">#2D2D2D</color>
+    <color name="input_stroke">#3D3D3D</color>
+
+    <!-- ==================== Buttons ==================== -->
+
+    <color name="button_primary">@color/primary</color>
+    <color name="button_secondary">@color/secondary</color>
+    <color name="button_outline_stroke">@color/primary</color>
+    <color name="button_outline_text">@color/primary</color>
+    <color name="button_outline_ripple">#1A42A5F5</color>
+
+    <!-- ==================== Bottom Navigation ==================== -->
+
+    <color name="bottom_nav_background">#1E1E1E</color>
+    <color name="bottom_nav_selected">@color/primary</color>
+    <color name="bottom_nav_unselected">#808080</color>
+    <color name="bottom_nav_ripple">#1A42A5F5</color>
+
+    <!-- ==================== FAB ==================== -->
+
+    <color name="fab_background">@color/secondary</color>
+    <color name="fab_icon">#FFFFFF</color>
+    <color name="fab_ripple">#4DB6AC</color>
+
+    <!-- ==================== Chips ==================== -->
+
+    <color name="chip_background">#3D3D3D</color>
+    <color name="chip_text">#B0B0B0</color>
+    <color name="chip_active_background">#1B3A1B</color>
+    <color name="chip_active_text">#66BB6A</color>
+    <color name="chip_inactive_background">#3D1A1A</color>
+    <color name="chip_inactive_text">#EF5350</color>
+
+    <!-- ==================== Search ==================== -->
+
+    <color name="search_background">#2D2D2D</color>
+    <color name="search_hint">#808080</color>
+
+    <!-- ==================== Map & Routes ==================== -->
+
+    <color name="route_primary">#42A5F5</color>
+    <color name="route_alternative">#B39DDB</color>
+    <color name="route_walking">#90A4AE</color>
+    <color name="marker_origin">#66BB6A</color>
+    <color name="marker_destination">#EF5350</color>
+    <color name="marker_user">#42A5F5</color>
+    <color name="marker_stop">#FF8A65</color>
+
+    <!-- ==================== ETA & Traffic ==================== -->
+
+    <color name="eta_text">#42A5F5</color>
+    <color name="traffic_light">#66BB6A</color>
+    <color name="traffic_moderate">#FFB74D</color>
+    <color name="traffic_heavy">#EF5350</color>
+
+    <!-- ==================== Rating ==================== -->
+
+    <color name="rating_star_filled">#FFCA28</color>
+    <color name="rating_star_empty">#3D3D3D</color>
+
+    <!-- ==================== Favorites ==================== -->
+
+    <color name="favorite_active">#EF5350</color>
+    <color name="favorite_inactive">#6E6E6E</color>
+
+    <!-- ==================== Timeline (Route Stops) ==================== -->
+
+    <color name="timeline_line">#3D3D3D</color>
+    <color name="timeline_dot_passed">@color/success</color>
+    <color name="timeline_dot_current">@color/primary</color>
+    <color name="timeline_dot_upcoming">#6E6E6E</color>
+
+    <!-- ==================== Shimmer Loading ==================== -->
+
+    <color name="shimmer_base">#2D2D2D</color>
+    <color name="shimmer_highlight">#3D3D3D</color>
+
+    <!-- ==================== Overlay ==================== -->
+
+    <color name="scrim">#B3000000</color>
+
+    <!-- ==================== Profile ==================== -->
+
+    <color name="avatar_background">#1A3A5C</color>
+    <color name="avatar_text">@color/primary</color>
+
+    <!-- ==================== Ripple ==================== -->
+
+    <color name="ripple_primary">#3342A5F5</color>
+    <color name="ripple_secondary">#334DB6AC</color>
+
+    <!-- Referenced by drawables/layouts -->
+    <color name="bottom_sheet_handle">#3D3D3D</color>
+    <color name="button_primary_pressed">#1E88E5</color>
+    <color name="button_secondary_pressed">#26A69A</color>
+    <color name="chip_background_selected">@color/primary_dark</color>
+    <color name="eta_background">#1B3A1B</color>
+    <color name="input_background_focused">#2D2D2D</color>
+    <color name="input_stroke_focused">@color/primary</color>
+    <color name="input_stroke_error">@color/error</color>
+    <color name="route_line_1">#42A5F5</color>
+    <color name="route_line_2">#B39DDB</color>
+    <color name="eta_fast">#66BB6A</color>
+
+</resources>

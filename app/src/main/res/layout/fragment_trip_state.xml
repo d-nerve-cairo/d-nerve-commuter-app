@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- Map — full screen behind sheet -->
+    <com.google.android.gms.maps.MapView
+        android:id="@+id/map_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/cd_route_map" />
+
+    <!-- Route Timeline (overlays the map, hidden by default) -->
+    <LinearLayout
+        android:id="@+id/timeline_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/background"
+        android:visibility="gone">
+
+        <!-- Timeline header: Route name + MAP button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="56dp"
+            android:paddingBottom="12dp"
+            android:background="@color/surface">
+
+            <TextView
+                android:id="@+id/timeline_route_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:ellipsize="end"
+                android:maxLines="1"
+                tools:text="Abbassia → Heliopolis" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_show_map"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="MAP"
+                android:textSize="12sp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:minWidth="64dp"
+                app:cornerRadius="18dp"
+                app:icon="@drawable/ic_map"
+                app:iconSize="16dp"
+                app:iconPadding="4dp" />
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider" />
+
+        <!-- Timeline RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/timeline_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingTop="8dp"
+            android:paddingBottom="120dp"
+            android:overScrollMode="never" />
+    </LinearLayout>
+
+    <!-- Bottom Sheet with trip state -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/bottom_sheet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bottom_sheet"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/margin_screen">
+
+            <!-- Drag Handle -->
+            <View
+                android:layout_width="40dp"
+                android:layout_height="4dp"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/bg_bottom_sheet_handle" />
+
+            <!-- ========== WAITING STATE ========== -->
+            <LinearLayout
+                android:id="@+id/waiting_state"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:visibility="visible">
+
+                <!-- Status Header -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <View
+                        android:id="@+id/waiting_pulse"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:background="@drawable/bg_timeline_dot" />
+
+                    <TextView
+                        android:id="@+id/waiting_title"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:text="@string/trip_waiting_for_driver"
+                        android:textAppearance="@style/TextAppearance.DNerve.TitleMedium" />
+
+                    <!-- TIMELINE toggle button (shows route timeline view) -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_show_timeline"
+                        style="@style/Widget.Material3.Button.TonalButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:text="STOPS"
+                        android:textSize="11sp"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:minWidth="56dp"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ic_route"
+                        app:iconSize="14dp"
+                        app:iconPadding="2dp" />
+                </LinearLayout>
+
+                <!-- Route Info -->
+                <TextView
+                    android:id="@+id/waiting_route_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:textAppearance="@style/TextAppearance.DNerve.BodyMedium"
+                    android:textColor="@color/text_secondary"
+                    tools:text="Abbassia → Heliopolis" />
+
+                <!-- The "I'm On Board" button is now ALWAYS available here -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/board_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_lg"
+                    android:text="@string/trip_im_on_board"
+                    app:cornerRadius="8dp" />
+
+                <!-- Driver Info (shown when driver active) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/driver_info_card"
+                    style="@style/Widget.DNerve.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/spacing_md">
+
+                        <TextView
+                            android:id="@+id/driver_name_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.DNerve.TitleSmall"
+                            tools:text="🚐 BUL" />
+
+                        <TextView
+                            android:id="@+id/driver_status_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xs"
+                            android:textColor="@color/text_secondary"
+                            tools:text="5 min away • 35 km/h" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Walking directions hint -->
+                <TextView
+                    android:id="@+id/walking_hint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:textColor="@color/text_secondary"
+                    android:text="@string/trip_walk_to_pickup" />
+
+                <!-- Cancel Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/cancel_trip_button"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_lg"
+                    android:text="@string/trip_cancel"
+                    android:textColor="@color/error" />
+
+                <!-- Navigate to Pickup Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_navigate_pickup"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:text="Navigate to Pickup on Google Maps"
+                    app:icon="@drawable/ic_map"
+                    app:iconGravity="textStart" />
+            </LinearLayout>
+
+            <!-- ========== BOARDING PROMPT (REMOVED: Button Moved to Waiting State) ========== -->
+
+            <!-- ========== ONGOING STATE ========== -->
+            <LinearLayout
+                android:id="@+id/ongoing_state"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <View
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:background="@drawable/bg_timeline_dot_passed" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:text="@string/trip_in_progress"
+                        android:textAppearance="@style/TextAppearance.DNerve.TitleMedium"
+                        android:textColor="@color/success" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/ongoing_route_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:textColor="@color/text_secondary"
+                    tools:text="Abbassia → Heliopolis" />
+
+                <!-- Trip Timer -->
+                <TextView
+                    android:id="@+id/trip_timer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:textAppearance="@style/TextAppearance.DNerve.ETA.Small"
+                    tools:text="5:23" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/trip_duration"
+                    android:textColor="@color/text_secondary" />
+
+                <!-- End Trip Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/end_trip_button"
+                    style="@style/Widget.DNerve.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height_lg"
+                    android:layout_marginTop="@dimen/spacing_xl"
+                    android:text="@string/trip_end" />
+
+                <!-- Track Destination on Map Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_navigate_destination"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:text="Track Route on Google Maps"
+                    app:icon="@drawable/ic_map"
+                    app:iconGravity="textStart" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Back Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/back_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/margin_screen"
+        android:src="@drawable/ic_arrow_back"
+        android:contentDescription="@string/cd_back"
+        app:backgroundTint="@color/surface"
+        app:tint="@color/text_primary"
+        app:fabSize="mini"
+        app:elevation="@dimen/elevation_medium" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

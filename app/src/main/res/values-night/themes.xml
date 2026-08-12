@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ==================== Base Application Theme (Dark) ==================== -->
+    
+    <style name="Theme.DNerveCommuter" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary Brand Color -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_dark</item>
+        <item name="colorOnPrimaryContainer">@color/primary_light</item>
+
+        <!-- Secondary/Accent Color -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_dark</item>
+        <item name="colorOnSecondaryContainer">@color/secondary_light</item>
+
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOnBackground">@color/on_background</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/error</item>
+        <item name="colorErrorContainer">@color/error_background</item>
+        <item name="colorOnError">@color/on_error</item>
+        <item name="colorOnErrorContainer">@color/error_light</item>
+
+        <!-- Outline -->
+        <item name="colorOutline">@color/border</item>
+        <item name="colorOutlineVariant">@color/divider_light</item>
+
+        <!-- System Bars -->
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+        <!-- Window -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowActivityTransitions">true</item>
+
+        <!-- Bottom Sheet -->
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.DNerve.BottomSheetDialog</item>
+        <item name="bottomSheetStyle">@style/Widget.DNerve.BottomSheet</item>
+
+        <!-- Button Styles -->
+        <item name="materialButtonStyle">@style/Widget.DNerve.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.DNerve.Button.Outlined</item>
+
+        <!-- Text Input -->
+        <item name="textInputStyle">@style/Widget.DNerve.TextInputLayout</item>
+
+        <!-- Card -->
+        <item name="materialCardViewStyle">@style/Widget.DNerve.Card</item>
+
+        <!-- Chip -->
+        <item name="chipStyle">@style/Widget.DNerve.Chip</item>
+
+        <!-- Bottom Navigation -->
+        <item name="bottomNavigationStyle">@style/Widget.DNerve.BottomNavigation</item>
+
+        <!-- FAB -->
+        <item name="floatingActionButtonStyle">@style/Widget.DNerve.FAB</item>
+    </style>
+
+    <!-- ==================== NoActionBar Alias ==================== -->
+
+    <style name="Theme.DNerveCommuter.NoActionBar" parent="Theme.DNerveCommuter" />
+
+    <!-- ==================== Splash Theme (Dark) ==================== -->
+
+    <style name="Theme.DNerveCommuter.Splash" parent="Theme.DNerveCommuter">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/splash_background</item>
+        <item name="android:navigationBarColor">@color/splash_background</item>
+    </style>
+
+</resources>

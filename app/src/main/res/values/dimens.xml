@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== Spacing (Material Design) ==================== -->
+    <dimen name="spacing_xxs">2dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="spacing_xxxl">64dp</dimen>
+
+    <!-- ==================== Margins & Padding ==================== -->
+    <dimen name="margin_screen">16dp</dimen>
+    <dimen name="margin_screen_large">24dp</dimen>
+    <dimen name="padding_content">16dp</dimen>
+    <dimen name="padding_card">16dp</dimen>
+    <dimen name="padding_button">14dp</dimen>
+    <dimen name="padding_input">12dp</dimen>
+    <dimen name="padding_chip">8dp</dimen>
+
+    <!-- ==================== Corner Radius ==================== -->
+    <dimen name="corner_radius_xs">4dp</dimen>
+    <dimen name="corner_radius_sm">8dp</dimen>
+    <dimen name="corner_radius_md">12dp</dimen>
+    <dimen name="corner_radius_lg">16dp</dimen>
+    <dimen name="corner_radius_xl">24dp</dimen>
+    <dimen name="corner_radius_round">28dp</dimen>
+    <dimen name="corner_radius_circle">50dp</dimen>
+
+    <!-- ==================== Elevation ==================== -->
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_low">2dp</dimen>
+    <dimen name="elevation_medium">4dp</dimen>
+    <dimen name="elevation_high">8dp</dimen>
+    <dimen name="elevation_very_high">12dp</dimen>
+    <dimen name="elevation_modal">24dp</dimen>
+
+    <!-- ==================== Icon Sizes ==================== -->
+    <dimen name="icon_size_xs">16dp</dimen>
+    <dimen name="icon_size_sm">20dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_lg">32dp</dimen>
+    <dimen name="icon_size_xl">48dp</dimen>
+    <dimen name="icon_size_xxl">64dp</dimen>
+    <dimen name="icon_size_huge">96dp</dimen>
+
+    <!-- ==================== Button Heights ==================== -->
+    <dimen name="button_height_sm">36dp</dimen>
+    <dimen name="button_height_md">48dp</dimen>
+    <dimen name="button_height_lg">56dp</dimen>
+
+    <!-- ==================== Input Heights ==================== -->
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="input_height_large">64dp</dimen>
+
+    <!-- ==================== Bottom Navigation ==================== -->
+    <dimen name="bottom_nav_height">56dp</dimen>
+    <dimen name="bottom_nav_icon_size">24dp</dimen>
+    <dimen name="bottom_nav_label_size">12sp</dimen>
+
+    <!-- ==================== Bottom Sheet ==================== -->
+    <dimen name="bottom_sheet_peek_height">200dp</dimen>
+    <dimen name="bottom_sheet_corner_radius">24dp</dimen>
+    <dimen name="bottom_sheet_handle_width">40dp</dimen>
+    <dimen name="bottom_sheet_handle_height">4dp</dimen>
+
+    <!-- ==================== Cards ==================== -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="route_card_height">140dp</dimen>
+    <dimen name="route_card_image_height">100dp</dimen>
+
+    <!-- ==================== Map ==================== -->
+    <dimen name="map_marker_size">32dp</dimen>
+    <dimen name="map_marker_anchor">16dp</dimen>
+    <dimen name="map_padding">100dp</dimen>
+    <dimen name="map_controls_margin">16dp</dimen>
+
+    <!-- ==================== Search Bar ==================== -->
+    <dimen name="search_bar_height">56dp</dimen>
+    <dimen name="search_bar_corner_radius">28dp</dimen>
+    <dimen name="search_bar_elevation">4dp</dimen>
+    <dimen name="search_bar_padding">16dp</dimen>
+
+    <!-- ==================== Profile ==================== -->
+    <dimen name="avatar_size_sm">40dp</dimen>
+    <dimen name="avatar_size_md">56dp</dimen>
+    <dimen name="avatar_size_lg">80dp</dimen>
+    <dimen name="avatar_size_xl">120dp</dimen>
+    <dimen name="avatar_border_width">3dp</dimen>
+    <dimen name="profile_header_height">200dp</dimen>
+
+    <!-- ==================== Timeline (Route Stops) ==================== -->
+    <dimen name="timeline_dot_size">12dp</dimen>
+    <dimen name="timeline_dot_size_large">16dp</dimen>
+    <dimen name="timeline_line_width">2dp</dimen>
+    <dimen name="timeline_line_width_thick">3dp</dimen>
+    <dimen name="timeline_item_spacing">16dp</dimen>
+
+    <!-- ==================== ETA Display ==================== -->
+    <dimen name="eta_text_size_large">48sp</dimen>
+    <dimen name="eta_text_size_medium">32sp</dimen>
+    <dimen name="eta_text_size_small">24sp</dimen>
+    <dimen name="eta_unit_size">14sp</dimen>
+    <dimen name="eta_card_height">80dp</dimen>
+
+    <!-- ==================== Fare Display ==================== -->
+    <dimen name="fare_text_size">24sp</dimen>
+    <dimen name="fare_currency_size">14sp</dimen>
+
+    <!-- ==================== FAB ==================== -->
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="fab_mini_size">40dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="fab_elevation">6dp</dimen>
+
+    <!-- ==================== Rating Stars ==================== -->
+    <dimen name="rating_star_size">24dp</dimen>
+    <dimen name="rating_star_size_large">36dp</dimen>
+    <dimen name="rating_star_spacing">4dp</dimen>
+
+    <!-- ==================== Chips ==================== -->
+    <dimen name="chip_height">32dp</dimen>
+    <dimen name="chip_corner_radius">16dp</dimen>
+    <dimen name="chip_icon_size">18dp</dimen>
+    <dimen name="chip_spacing">8dp</dimen>
+
+    <!-- ==================== Dividers ==================== -->
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="divider_margin">16dp</dimen>
+    <dimen name="divider_thick">2dp</dimen>
+
+    <!-- ==================== Touch Targets (Accessibility) ==================== -->
+    <dimen name="touch_target_min">48dp</dimen>
+
+    <!-- ==================== Text Sizes ==================== -->
+    <dimen name="text_size_display">48sp</dimen>
+    <dimen name="text_size_headline_large">32sp</dimen>
+    <dimen name="text_size_headline_medium">28sp</dimen>
+    <dimen name="text_size_headline_small">24sp</dimen>
+    <dimen name="text_size_title_large">22sp</dimen>
+    <dimen name="text_size_title_medium">18sp</dimen>
+    <dimen name="text_size_title_small">16sp</dimen>
+    <dimen name="text_size_body_large">16sp</dimen>
+    <dimen name="text_size_body_medium">14sp</dimen>
+    <dimen name="text_size_body_small">12sp</dimen>
+    <dimen name="text_size_label_large">14sp</dimen>
+    <dimen name="text_size_label_medium">12sp</dimen>
+    <dimen name="text_size_label_small">11sp</dimen>
+    <dimen name="text_size_caption">12sp</dimen>
+    <dimen name="text_size_overline">10sp</dimen>
+
+    <!-- ==================== Splash Screen ==================== -->
+    <dimen name="splash_logo_size">120dp</dimen>
+    <dimen name="splash_text_margin">32dp</dimen>
+
+    <!-- ==================== Login/Register ==================== -->
+    <dimen name="auth_logo_size">80dp</dimen>
+    <dimen name="auth_form_spacing">16dp</dimen>
+    <dimen name="auth_button_margin_top">24dp</dimen>
+
+    <!-- ==================== List Items ==================== -->
+    <dimen name="list_item_height">72dp</dimen>
+    <dimen name="list_item_height_small">56dp</dimen>
+    <dimen name="list_item_icon_margin">16dp</dimen>
+    <dimen name="list_item_text_margin">16dp</dimen>
+
+    <!-- ==================== Progress Indicators ==================== -->
+    <dimen name="progress_bar_height">4dp</dimen>
+    <dimen name="progress_circular_size">48dp</dimen>
+    <dimen name="progress_circular_size_small">24dp</dimen>
+
+    <!-- ==================== Snackbar ==================== -->
+    <dimen name="snackbar_margin">8dp</dimen>
+    <dimen name="snackbar_margin_bottom">16dp</dimen>
+
+    <!-- ==================== Dialog ==================== -->
+    <dimen name="dialog_corner_radius">24dp</dimen>
+    <dimen name="dialog_padding">24dp</dimen>
+    <dimen name="dialog_max_width">320dp</dimen>
+
+    <!-- Timeline -->
+    <dimen name="timeline_column_width">32dp</dimen>
+    <!-- <dimen name="timeline_line_width">2dp</dimen> already defined above -->
+    <!-- <dimen name="timeline_dot_size">12dp</dimen> already defined above -->
+
+    <!-- List Items -->
+    <dimen name="list_item_height_sm">48dp</dimen>
+    <dimen name="list_item_height_md">64dp</dimen>
+    <dimen name="list_item_height_lg">80dp</dimen>
+</resources>

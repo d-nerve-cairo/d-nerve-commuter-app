@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== App Info ==================== -->
+    <string name="app_name">D-Nerve</string>
+    <string name="app_name_full">D-Nerve Commuter</string>
+    <string name="app_tagline">Cairo\'s Smart Transit Companion</string>
+    <string name="app_version">Version %s</string>
+
+    <!-- ==================== Common Actions ==================== -->
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_done">Done</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_back">Back</string>
+    <string name="action_next">Next</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_submit">Submit</string>
+    <string name="action_share">Share</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_view_all">View All</string>
+    <string name="action_see_more">See More</string>
+    <string name="action_show_less">Show Less</string>
+    <string name="action_learn_more">Learn More</string>
+
+    <!-- ==================== Navigation ==================== -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_history">History</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_trips">Trips</string>
+
+    <!-- ==================== Authentication ==================== -->
+    <string name="auth_login">Log In</string>
+    <string name="auth_signup">Sign Up</string>
+    <string name="auth_logout">Log Out</string>
+    <string name="auth_register">Create Account</string>
+    <string name="auth_forgot_password">Forgot Password?</string>
+    <string name="auth_reset_password">Reset Password</string>
+    <string name="auth_already_have_account">Already have an account?</string>
+    <string name="auth_dont_have_account">Don\'t have an account?</string>
+    <string name="auth_or_continue_with">or continue with</string>
+    <string name="auth_terms_agree">By continuing, you agree to our</string>
+    <string name="auth_terms_of_service">Terms of Service</string>
+    <string name="auth_privacy_policy">Privacy Policy</string>
+    <string name="auth_and">" and "</string>
+    <string name="auth_welcome_back">Welcome Back</string>
+    <string name="auth_create_account">Create Account</string>
+
+    <!-- Auth Fields -->
+    <string name="field_email">Email</string>
+    <string name="field_password">Password</string>
+    <string name="field_confirm_password">Confirm Password</string>
+    <string name="field_first_name">First Name</string>
+    <string name="field_last_name">Last Name</string>
+    <string name="field_phone">Phone Number</string>
+    <string name="field_current_password">Current Password</string>
+    <string name="field_new_password">New Password</string>
+
+    <!-- Auth Hints -->
+    <string name="hint_email">Enter your email</string>
+    <string name="hint_password">Enter your password</string>
+    <string name="hint_confirm_password">Confirm your password</string>
+    <string name="hint_first_name">Enter first name</string>
+    <string name="hint_last_name">Enter last name</string>
+    <string name="hint_phone">e.g., +20 1X XXXX XXXX</string>
+
+    <!-- Auth Errors -->
+    <string name="error_email_required">Email is required</string>
+    <string name="error_email_invalid">Please enter a valid email</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_short">Password must be at least 8 characters</string>
+    <string name="error_password_mismatch">Passwords don\'t match</string>
+    <string name="error_first_name_required">First name is required</string>
+    <string name="error_last_name_required">Last name is required</string>
+    <string name="error_phone_invalid">Please enter a valid phone number</string>
+    <string name="error_login_failed">Login failed. Please check your credentials.</string>
+    <string name="error_register_failed">Registration failed. Please try again.</string>
+    <string name="error_email_exists">An account with this email already exists</string>
+
+    <!-- Auth Success -->
+    <string name="success_login">Welcome back!</string>
+    <string name="success_register">Account created successfully!</string>
+    <string name="success_logout">You have been logged out</string>
+    <string name="success_password_reset">Password reset email sent</string>
+
+    <!-- ==================== Home Screen ==================== -->
+    <string name="home_greeting">Hello, %s!</string>
+    <string name="home_greeting_default">Hello!</string>
+    <string name="home_where_to">Where are you going?</string>
+    <string name="home_search_placeholder">Search routes, stops, or places…</string>
+    <string name="home_nearby_routes">Nearby Routes</string>
+    <string name="home_popular_routes">Popular Routes</string>
+    <string name="home_recent_trips">Recent Trips</string>
+    <string name="home_no_nearby_routes">No routes found nearby</string>
+    <string name="home_loading_routes">Finding routes near you…</string>
+
+    <!-- ==================== Search ==================== -->
+    <string name="search_title">Search Routes</string>
+    <string name="search_placeholder">Where do you want to go?</string>
+    <string name="search_origin_placeholder">From (current location)</string>
+    <string name="search_destination_placeholder">To (destination)</string>
+    <string name="search_recent">Recent Searches</string>
+    <string name="search_clear_recent">Clear All</string>
+    <string name="search_no_results">No routes found</string>
+    <string name="search_no_results_message">Try different keywords or adjust your location</string>
+    <string name="search_results">%d routes found</string>
+    <string name="search_results_single">1 route found</string>
+    <string name="search_searching">Searching…</string>
+    <string name="search_suggestions">Suggestions</string>
+    <string name="search_popular_destinations">Popular Destinations</string>
+
+    <!-- ==================== Routes ==================== -->
+    <string name="route_details">Route Details</string>
+    <string name="route_name">Route %s</string>
+    <string name="route_from_to">%1$s → %2$s</string>
+    <string name="route_stops">%d stops</string>
+    <string name="route_stops_single">1 stop</string>
+    <string name="route_eta">ETA</string>
+    <string name="route_eta_value">%d min</string>
+    <string name="route_eta_hours">%1$dh %2$dm</string>
+    <string name="route_distance">Distance</string>
+    <string name="route_fare">Fare</string>
+    <string name="route_fare_value">%1$.0f %2$s</string>
+    <string name="route_frequency">Every %d min</string>
+    <string name="route_view_on_map">View on Map</string>
+    <string name="route_all_stops">All Stops</string>
+    <string name="route_start_navigation">Track Ride</string>
+    <string name="route_add_favorite">Add to Favorites</string>
+    <string name="route_remove_favorite">Remove from Favorites</string>
+    <string name="route_share">Share Route</string>
+    <string name="route_operating_hours">Operating: %1$s - %2$s</string>
+    <string name="route_not_available">Route currently unavailable</string>
+
+    <!-- ==================== Stops ==================== -->
+    <string name="stop_current">Current Stop</string>
+    <string name="stop_next">Next Stop</string>
+    <string name="stop_arriving">Arriving</string>
+    <string name="stop_passed">Passed</string>
+    <string name="stop_upcoming">Upcoming</string>
+    <string name="stop_eta">%d min away</string>
+    <string name="stop_landmark">Near %s</string>
+
+    <!-- ==================== ETA ==================== -->
+    <string name="eta_minutes">min</string>
+    <string name="eta_min_short">min</string>
+    <string name="eta_hours">hr</string>
+    <string name="eta_now">Now</string>
+    <string name="eta_arriving_soon">Arriving soon</string>
+    <string name="eta_less_than_minute">&lt;1 min</string>
+    <string name="eta_updating">Updating ETA…</string>
+    <string name="eta_live">Live</string>
+    <string name="eta_estimated">Estimated</string>
+    <string name="eta_confidence_high">High confidence</string>
+    <string name="eta_confidence_medium">Medium confidence</string>
+    <string name="eta_confidence_low">Low confidence</string>
+
+    <!-- Traffic -->
+    <string name="traffic_light">Light Traffic</string>
+    <string name="traffic_moderate">Moderate Traffic</string>
+    <string name="traffic_heavy">Heavy Traffic</string>
+
+    <!-- ==================== Favorites ==================== -->
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty">No favorite routes yet</string>
+    <string name="favorites_empty_message">Save your frequently used routes here for quick access</string>
+    <string name="favorites_add_first">Add Your First Favorite</string>
+    <string name="favorites_added">Added to favorites</string>
+    <string name="favorites_removed">Removed from favorites</string>
+    <string name="favorites_limit_reached">Maximum favorites reached</string>
+
+    <!-- ==================== Profile ==================== -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_view">View Profile</string>
+    <string name="profile_trips_count">%d trips</string>
+    <string name="profile_member_since">Member since %s</string>
+    <string name="profile_update_success">Profile updated successfully</string>
+    <string name="profile_update_failed">Failed to update profile</string>
+    <string name="profile_settings">Settings</string>
+
+    <!-- Profile Sections -->
+    <string name="profile_section_account">Account</string>
+    <string name="profile_section_preferences">Preferences</string>
+    <string name="profile_section_support">Support</string>
+    <string name="profile_section_about">About</string>
+
+    <!-- Profile Options -->
+    <string name="profile_personal_info">Personal Information</string>
+    <string name="profile_change_password">Change Password</string>
+    <string name="profile_trip_history">Trip History</string>
+    <string name="profile_payment_methods">Payment Methods</string>
+    <string name="profile_notifications">Notifications</string>
+    <string name="profile_notifications_on">Notifications enabled</string>
+    <string name="profile_notifications_off">Notifications disabled</string>
+    <string name="profile_language">Language</string>
+    <string name="profile_dark_mode">Dark Mode</string>
+    <string name="profile_help_center">Help Center</string>
+    <string name="profile_contact_support">Contact Support</string>
+    <string name="profile_rate_app">Rate the App</string>
+    <string name="profile_privacy_policy">Privacy Policy</string>
+    <string name="profile_terms_of_service">Terms of Service</string>
+    <string name="profile_terms">Terms of Service</string>
+    <string name="profile_app_version">App Version</string>
+    <string name="profile_delete_account">Delete Account</string>
+
+    <!-- ==================== Trip State (NEW) ==================== -->
+    <string name="trip_waiting_for_driver">Waiting for driver…</string>
+    <string name="trip_waiting_no_driver">Waiting for next microbus…</string>
+    <string name="trip_walk_to_pickup">Walk to the pickup point — the driver will pass through</string>
+    <string name="trip_at_pickup">You\'re at the pickup point. Wait for the driver.</string>
+    <string name="trip_driver_arriving">🚐 Driver is arriving!</string>
+    <string name="trip_im_on_board">I\'m On Board</string>
+    <string name="trip_not_yet">Not Yet</string>
+    <string name="trip_in_progress">Trip in progress</string>
+    <string name="trip_duration">Duration</string>
+    <string name="trip_end">End Trip</string>
+    <string name="trip_cancel">Cancel Trip</string>
+    <string name="trip_started">Trip started!</string>
+    <string name="trip_ended">Trip ended</string>
+    <string name="trip_cancelled">Trip cancelled</string>
+    <string name="trip_recorded">Trip recorded</string>
+
+    <!-- ==================== Rating (NEW) ==================== -->
+    <string name="rate_title">Rate Your Trip</string>
+    <string name="rate_driver_prompt">How was your trip with %s?</string>
+    <string name="rate_comment_hint">Add a comment (optional)</string>
+    <string name="rate_submit">Submit</string>
+    <string name="rate_skip">Skip</string>
+    <string name="rate_thanks">Thanks for your feedback!</string>
+    <string name="rate_select_stars">Please select a rating</string>
+
+    <!-- ==================== Trip History (NEW) ==================== -->
+    <string name="trip_history_title">Trip History</string>
+    <string name="trip_history_empty">No trips yet</string>
+    <string name="trip_history_empty_message">Your completed trips will appear here</string>
+
+    <!-- ==================== Trip History (existing) ==================== -->
+    <string name="history_title">Trip History</string>
+    <string name="history_empty">No trips yet</string>
+    <string name="history_empty_message">Your completed trips will appear here</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+    <string name="history_this_week">This Week</string>
+    <string name="history_this_month">This Month</string>
+    <string name="history_older">Older</string>
+    <string name="history_trip_completed">Completed</string>
+    <string name="history_trip_cancelled">Cancelled</string>
+    <string name="history_trip_in_progress">In Progress</string>
+
+    <!-- ==================== Settings ==================== -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_notifications">Push Notifications</string>
+    <string name="settings_location">Location Services</string>
+    <string name="settings_units">Distance Units</string>
+    <string name="settings_units_km">Kilometers</string>
+    <string name="settings_units_miles">Miles</string>
+
+    <!-- ==================== Permissions ==================== -->
+    <string name="permission_location_title">Location Access</string>
+    <string name="permission_location_message">D-Nerve needs access to your location to show nearby routes and provide accurate ETAs.</string>
+    <string name="permission_location_denied">Location permission denied. Some features may not work properly.</string>
+    <string name="permission_location_settings">Open Settings</string>
+    <string name="permission_notification_title">Enable Notifications</string>
+    <string name="permission_notification_message">Get notified about route updates and ETAs.</string>
+
+    <!-- ==================== Errors ==================== -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection. Please check your network.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_timeout">Request timed out. Please try again.</string>
+    <string name="error_unauthorized">Session expired. Please log in again.</string>
+    <string name="error_not_found">Resource not found.</string>
+    <string name="error_loading">Failed to load data</string>
+    <string name="error_location">Could not get your location</string>
+    <string name="error_location_disabled">Location services are disabled</string>
+    <string name="error_no_routes">No routes available</string>
+
+    <!-- ==================== Empty States ==================== -->
+    <string name="empty_search">Search for routes by destination or stop name</string>
+    <string name="empty_favorites">You haven\'t added any favorites yet</string>
+    <string name="empty_history">Your trip history will appear here</string>
+    <string name="empty_notifications">No notifications yet</string>
+
+    <!-- ==================== Loading States ==================== -->
+    <string name="loading">Loading…</string>
+    <string name="loading_routes">Loading routes…</string>
+    <string name="loading_profile">Loading profile…</string>
+    <string name="loading_eta">Calculating ETA…</string>
+    <string name="loading_please_wait">Please wait…</string>
+
+    <!-- ==================== Confirmation Dialogs ==================== -->
+    <string name="confirm_logout_title">Log Out?</string>
+    <string name="confirm_logout_message">Are you sure you want to log out?</string>
+    <string name="confirm_delete_account_title">Delete Account?</string>
+    <string name="confirm_delete_account_message">This action cannot be undone. All your data will be permanently deleted.</string>
+    <string name="confirm_clear_history_title">Clear History?</string>
+    <string name="confirm_clear_history_message">This will remove all your search history.</string>
+
+    <!-- ==================== Success Messages ==================== -->
+    <string name="success_generic">Success!</string>
+    <string name="success_saved">Saved successfully</string>
+    <string name="success_deleted">Deleted successfully</string>
+    <string name="success_copied">Copied to clipboard</string>
+
+    <!-- ==================== Map ==================== -->
+    <string name="map_my_location">My Location</string>
+    <string name="map_zoom_in">Zoom In</string>
+    <string name="map_zoom_out">Zoom Out</string>
+    <string name="map_traffic_layer">Traffic Layer</string>
+    <string name="map_satellite_view">Satellite View</string>
+    <string name="map_center_on_me">Center on my location</string>
+
+    <!-- ==================== Rating (existing) ==================== -->
+    <string name="rating_title">Rate Your Trip</string>
+    <string name="rating_message">How was your experience?</string>
+    <string name="rating_feedback_hint">Share your feedback (optional)</string>
+    <string name="rating_submit">Submit Rating</string>
+    <string name="rating_skip">Skip</string>
+    <string name="rating_thanks">Thanks for your feedback!</string>
+
+    <!-- ==================== Offline Mode ==================== -->
+    <string name="offline_mode">You\'re offline</string>
+    <string name="offline_message">Some features may be limited</string>
+    <string name="offline_cached_data">Showing cached data</string>
+
+    <!-- ==================== Units & Formatting ==================== -->
+    <string name="format_km">%s km</string>
+    <string name="format_m">%s m</string>
+    <string name="format_minutes">%d min</string>
+    <string name="format_hours_minutes">%1$dh %2$dm</string>
+    <string name="format_currency_egp">%s EGP</string>
+
+    <!-- ==================== Accessibility ==================== -->
+    <string name="cd_back_button">Go back</string>
+    <string name="cd_close_button">Close</string>
+    <string name="cd_menu_button">Open menu</string>
+    <string name="cd_search_button">Search</string>
+    <string name="cd_favorite_button">Toggle favorite</string>
+    <string name="cd_location_button">My location</string>
+    <string name="cd_route_card">Route from %1$s to %2$s, %3$d minutes</string>
+    <string name="cd_profile_picture">Profile picture</string>
+    <string name="cd_loading">Loading content</string>
+    <string name="cd_rating_stars">Rating: %s out of 5 stars</string>
+    <string name="cd_remove_favorite">Remove favorite</string>
+    <string name="cd_map_view">Map showing nearby routes</string>
+    <string name="cd_my_location">Center map on my location</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_route_map">Route map</string>
+    <string name="cd_share_route">Share route</string>
+    <string name="cd_favorite_route">Toggle favorite</string>
+
+    <!-- ==================== Misc ==================== -->
+    <string name="coming_soon">Coming soon</string>
+</resources>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "52290323471",
+    "project_id": "d-nerve-driver",
+    "storage_bucket": "d-nerve-driver.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:52290323471:android:148e81b1224fef76528f7a",
+        "android_client_info": {
+          "package_name": "com.dnervecairo.commuter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCK5xZjqdRpQXc8IPAVEmtDWD3tAJj44g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:52290323471:android:868338b1c3b55a5f528f7a",
+        "android_client_info": {
+          "package_name": "com.dnervecairo.driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCK5xZjqdRpQXc8IPAVEmtDWD3tAJj44g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

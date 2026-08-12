@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== App Info ==================== -->
+    <string name="app_name">دي-نيرف</string>
+    <string name="app_name_full">دي-نيرف للركاب</string>
+    <string name="app_tagline">رفيقك الذكي للتنقل في القاهرة</string>
+    <string name="app_version">الإصدار %s</string>
+
+    <!-- ==================== Common Actions ==================== -->
+    <string name="action_ok">موافق</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_done">تم</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_next">التالي</string>
+    <string name="action_skip">تخطي</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_submit">إرسال</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_view_all">عرض الكل</string>
+    <string name="action_see_more">المزيد</string>
+    <string name="action_show_less">أقل</string>
+    <string name="action_learn_more">اعرف المزيد</string>
+
+    <!-- ==================== Navigation ==================== -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_search">بحث</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_profile">الملف الشخصي</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_saved">المحفوظة</string>
+    <string name="nav_trips">الرحلات</string>
+
+    <!-- ==================== Authentication ==================== -->
+    <string name="auth_login">تسجيل الدخول</string>
+    <string name="auth_signup">إنشاء حساب</string>
+    <string name="auth_logout">تسجيل الخروج</string>
+    <string name="auth_register">إنشاء حساب جديد</string>
+    <string name="auth_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="auth_reset_password">إعادة تعيين لَمَّة المرور</string>
+    <string name="auth_already_have_account">لديك حساب فعلًا؟</string>
+    <string name="auth_dont_have_account">ليس لديك حساب؟</string>
+    <string name="auth_or_continue_with">أو المتابعة باستخدام</string>
+    <string name="auth_terms_agree">بالمتابعة، أنت توافق على</string>
+    <string name="auth_terms_of_service">شروط الخدمة</string>
+    <string name="auth_privacy_policy">سياسة الخصوصية</string>
+    <string name="auth_and">" و "</string>
+    <string name="auth_welcome_back">مرحبًا بعودتك</string>
+    <string name="auth_create_account">إنشاء حساب</string>
+
+    <!-- Auth Fields -->
+    <string name="field_email">البريد الإلكتروني</string>
+    <string name="field_password">كلمة المرور</string>
+    <string name="field_confirm_password">تأكيد كلمة المرور</string>
+    <string name="field_first_name">الاسم الأول</string>
+    <string name="field_last_name">الاسم الأخير</string>
+    <string name="field_phone">رقم الهاتف</string>
+    <string name="field_current_password">كلمة المرور الحالية</string>
+    <string name="field_new_password">كلمة المرور الجديدة</string>
+
+    <!-- Auth Hints -->
+    <string name="hint_email">أدخل بريدك الإلكتروني</string>
+    <string name="hint_password">أدخل كلمة المرور</string>
+    <string name="hint_confirm_password">أكد كلمة المرور</string>
+    <string name="hint_first_name">أدخل الاسم الأول</string>
+    <string name="hint_last_name">أدخل الاسم الأخير</string>
+    <string name="hint_phone">مثال: +20 1X XXXX XXXX</string>
+
+    <!-- Auth Errors -->
+    <string name="error_email_required">البريد الإلكتروني مطلوب</string>
+    <string name="error_email_invalid">يرجى إدخال بريد إلكتروني صحيح</string>
+    <string name="error_password_required">كلمة المرور مطلوبة</string>
+    <string name="error_password_short">كلمة المرور يجب أن تكون ٨ أحرف على الأقل</string>
+    <string name="error_password_mismatch">كلمات المرور غير متطابقة</string>
+    <string name="error_first_name_required">الاسم الأول مطلوب</string>
+    <string name="error_last_name_required">الاسم الأخير مطلوب</string>
+    <string name="error_phone_invalid">يرجى إدخال رَقَم هاتف صحيح</string>
+    <string name="error_login_failed">فشل تسجيل الدخول. يرجى التحقق من بياناتك.</string>
+    <string name="error_register_failed">فشل التسجيل. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_email_exists">يوجد حساب بهذا البريد الإلكتروني بالفعل</string>
+
+    <!-- Auth Success -->
+    <string name="success_login">مرحباً بعودتك!</string>
+    <string name="success_register">تم إنشاء الحساب بنجاح!</string>
+    <string name="success_logout">تم تسجيل الخروج</string>
+    <string name="success_password_reset">تم إرسال رابط إعادة تعيين كلمة المرور</string>
+
+    <!-- ==================== Home Screen ==================== -->
+    <string name="home_greeting">أهلاً، %s!</string>
+    <string name="home_greeting_default">أهلاً!</string>
+    <string name="home_where_to">إلى أين تريد الذَّهاب؟</string>
+    <string name="home_search_placeholder">ابحث عن خطوط أو محطات أو أماكن…</string>
+    <string name="home_nearby_routes">الخطوط القريبة</string>
+    <string name="home_popular_routes">الخطوط الشائعة</string>
+    <string name="home_recent_trips">الرحلات الأخيرة</string>
+    <string name="home_no_nearby_routes">لا توجد خطوط قريبة</string>
+    <string name="home_loading_routes">جاري البحث عن الخطوط القريبة…</string>
+
+    <!-- ==================== Search ==================== -->
+    <string name="search_title">بحث الخطوط</string>
+    <string name="search_placeholder">إلى أين تريد الذَّهاب؟</string>
+    <string name="search_origin_placeholder">من (موقعك الحالي)</string>
+    <string name="search_destination_placeholder">إلى (الوجهة)</string>
+    <string name="search_recent">عمليات البحث الأخيرة</string>
+    <string name="search_clear_recent">مسح الكل</string>
+    <string name="search_no_results">لا توجد نتائج</string>
+    <string name="search_no_results_message">جرب كلمات مختلفة أو غيّر موقعك</string>
+    <string name="search_results">تم العثور على %d خطوط</string>
+    <string name="search_results_single">تم العثور على خط واحد</string>
+    <string name="search_searching">جاري البحث…</string>
+    <string name="search_suggestions">اقتراحات</string>
+    <string name="search_popular_destinations">الوجهات الشائعة</string>
+
+    <!-- ==================== Routes ==================== -->
+    <string name="route_details">تفاصيل الخط</string>
+    <string name="route_name">خط %s</string>
+    <string name="route_from_to">%1$s ← %2$s</string>
+    <string name="route_stops">%d محطات</string>
+    <string name="route_stops_single">محطة واحدة</string>
+    <string name="route_eta">الوقت المتوقع</string>
+    <string name="route_eta_value">%d دقيقة</string>
+    <string name="route_eta_hours">%1$d س %2$d د</string>
+    <string name="route_distance">المسافة</string>
+    <string name="route_fare">الأجرة</string>
+    <string name="route_fare_value">%1$.0f %2$s</string>
+    <string name="route_frequency">كل %d دقيقة</string>
+    <string name="route_view_on_map">عرض على الخريطة</string>
+    <string name="route_all_stops">جميع المحطات</string>
+    <string name="route_start_navigation">بدء التنقل</string>
+    <string name="route_add_favorite">إضافة للمفضلة</string>
+    <string name="route_remove_favorite">إزالة من المفضلة</string>
+    <string name="route_share">مشاركة الخط</string>
+    <string name="route_operating_hours">أوقات العمل: %1$s - %2$s</string>
+    <string name="route_not_available">الخط غير متاح حالياً</string>
+
+    <!-- ==================== Stops ==================== -->
+    <string name="stop_current">المحطة الحالية</string>
+    <string name="stop_next">المحطة التالية</string>
+    <string name="stop_arriving">الوصول</string>
+    <string name="stop_passed">مرّت</string>
+    <string name="stop_upcoming">قادمة</string>
+    <string name="stop_eta">%d دقيقة</string>
+    <string name="stop_landmark">بالقرب من %s</string>
+
+    <!-- ==================== ETA ==================== -->
+    <string name="eta_minutes">د</string>
+    <string name="eta_min_short">د</string>
+    <string name="eta_hours">س</string>
+    <string name="eta_now">الآن</string>
+    <string name="eta_arriving_soon">الوصول قريباً</string>
+    <string name="eta_less_than_minute">أقل من دقيقة</string>
+    <string name="eta_updating">جاري التحديث…</string>
+    <string name="eta_live">مباشر</string>
+    <string name="eta_estimated">تقديري</string>
+    <string name="eta_confidence_high">دقة عالية</string>
+    <string name="eta_confidence_medium">دقة متوسطة</string>
+    <string name="eta_confidence_low">دقة منخفضة</string>
+
+    <!-- Traffic -->
+    <string name="traffic_light">حركة مرور خفيفة</string>
+    <string name="traffic_moderate">حركة مرور متوسطة</string>
+    <string name="traffic_heavy">زحام مروري</string>
+
+    <!-- ==================== Favorites ==================== -->
+    <string name="favorites_title">المفضلة</string>
+    <string name="favorites_empty">لا توجد خطوط مفضلة</string>
+    <string name="favorites_empty_message">احفظ خطوطك المتكررة هنا للوصول السريع</string>
+    <string name="favorites_add_first">أضف أول خط مفضل</string>
+    <string name="favorites_added">تمت الإضافة للمفضلة</string>
+    <string name="favorites_removed">تمت الإزالة من المفضلة</string>
+    <string name="favorites_limit_reached">تم الوصول للحد الأقصى</string>
+
+    <!-- ==================== Profile ==================== -->
+    <string name="profile_title">الملف الشخصي</string>
+    <string name="profile_edit">تعديل المِلَفّ الشخصي</string>
+    <string name="profile_view">عرض المِلَفّ الشخصي</string>
+    <string name="profile_trips_count">%d رحلة</string>
+    <string name="profile_member_since">عضو منذ %s</string>
+    <string name="profile_update_success">تم تحديث المِلَفّ الشخصي</string>
+    <string name="profile_update_failed">فشل تحديث المِلَفّ الشخصي</string>
+    <string name="profile_settings">الإعدادات</string>
+
+    <!-- Profile Sections -->
+    <string name="profile_section_account">الحساب</string>
+    <string name="profile_section_preferences">التفضيلات</string>
+    <string name="profile_section_support">الدعم</string>
+    <string name="profile_section_about">حول</string>
+
+    <!-- Profile Options -->
+    <string name="profile_personal_info">المعلومات الشخصية</string>
+    <string name="profile_change_password">تغيير كلمة المرور</string>
+    <string name="profile_trip_history">سجل الرحلات</string>
+    <string name="profile_payment_methods">طرق الدفع</string>
+    <string name="profile_notifications">الإشعارات</string>
+    <string name="profile_notifications_on">تم تفعيل الإشعارات</string>
+    <string name="profile_notifications_off">تم إيقاف الإشعارات</string>
+    <string name="profile_language">اللغة</string>
+    <string name="profile_dark_mode">الوضع الداكن</string>
+    <string name="profile_help_center">مركز المساعدة</string>
+    <string name="profile_contact_support">تواصل معنا</string>
+    <string name="profile_rate_app">قيّم التطبيق</string>
+    <string name="profile_privacy_policy">سياسة الخصوصية</string>
+    <string name="profile_terms_of_service">شروط الخدمة</string>
+    <string name="profile_terms">شروط الخدمة</string>
+    <string name="profile_app_version">إصدار التطبيق</string>
+    <string name="profile_delete_account">حذف الحساب</string>
+
+    <!-- ==================== Trip State (NEW) ==================== -->
+    <string name="trip_waiting_for_driver">في انتظار السائق…</string>
+    <string name="trip_waiting_no_driver">في انتظار الميكروباص القادم…</string>
+    <string name="trip_walk_to_pickup">امشِ إلى نقطة الالتقاط — السائق سيمر من هنا</string>
+    <string name="trip_at_pickup">أنت في نقطة الالتقاط. انتظر السائق.</string>
+    <string name="trip_driver_arriving">🚐 السائق يقترب!</string>
+    <string name="trip_im_on_board">أنا في الميكروباص</string>
+    <string name="trip_not_yet">ليس بعد</string>
+    <string name="trip_in_progress">الرحلة جارية</string>
+    <string name="trip_duration">المدة</string>
+    <string name="trip_end">إنهاء الرحلة</string>
+    <string name="trip_cancel">إلغاء الرحلة</string>
+    <string name="trip_started">بدأت الرحلة!</string>
+    <string name="trip_ended">انتهت الرحلة</string>
+    <string name="trip_cancelled">تم إلغاء الرحلة</string>
+    <string name="trip_recorded">تم تسجيل الرحلة</string>
+
+    <!-- ==================== Rating (NEW) ==================== -->
+    <string name="rate_title">قيّم رحلتك</string>
+    <string name="rate_driver_prompt">كيف كانت رحلتك مع %s؟</string>
+    <string name="rate_comment_hint">أضف تعليقًا (اختياري)</string>
+    <string name="rate_submit">إرسال</string>
+    <string name="rate_skip">تخطي</string>
+    <string name="rate_thanks">شكرًا على تقييمك!</string>
+    <string name="rate_select_stars">يرجى اختيار تقييم</string>
+
+    <!-- ==================== Trip History (NEW) ==================== -->
+    <string name="trip_history_title">سجل الرحلات</string>
+    <string name="trip_history_empty">لا توجد رحلات بعد</string>
+    <string name="trip_history_empty_message">ستظهر رحلاتك المكتملة هنا</string>
+
+    <!-- ==================== Trip History (existing) ==================== -->
+    <string name="history_title">سجل الرحلات</string>
+    <string name="history_empty">لا توجد رِحْلات بعد</string>
+    <string name="history_empty_message">ستظهر رحلاتك المكتملة هنا</string>
+    <string name="history_today">اليوم</string>
+    <string name="history_yesterday">أمس</string>
+    <string name="history_this_week">هذا الأسبوع</string>
+    <string name="history_this_month">هذا الشهر</string>
+    <string name="history_older">أقدم</string>
+    <string name="history_trip_completed">مكتملة</string>
+    <string name="history_trip_cancelled">ملغاة</string>
+    <string name="history_trip_in_progress">جارية</string>
+
+    <!-- ==================== Settings ==================== -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_theme_system">تلقائي</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_location">خدمات الموقع</string>
+    <string name="settings_units">وحدة المسافة</string>
+    <string name="settings_units_km">كيلومترات</string>
+    <string name="settings_units_miles">أميال</string>
+
+    <!-- ==================== Permissions ==================== -->
+    <string name="permission_location_title">صلاحية الموقع</string>
+    <string name="permission_location_message">يحتاج دي-نيرف للوصول إلى موقعك لعرض الخطوط القريبة وتقديم أوقات وصول دقيقة.</string>
+    <string name="permission_location_denied">تم رفض صَلاحِيَة الموقع. بعض الميزات قد لا تعمل بشكل صحيح.</string>
+    <string name="permission_location_settings">فتح الإعدادات</string>
+    <string name="permission_notification_title">تفعيل الإشعارات</string>
+    <string name="permission_notification_message">احصل على إشعارات حول تحديثات الخطوط وأوقات الوصول.</string>
+
+    <!-- ==================== Errors ==================== -->
+    <string name="error_generic">حدث خطأ ما. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_network">لا يوجد اتصال بالإنترنت. يرجى التحقق من الشبكة.</string>
+    <string name="error_server">خطأ في الخادم. يرجى المحاولة لاحقًا.</string>
+    <string name="error_timeout">انتهت مهلة الطلب. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_unauthorized">انتهت الجِلسة. يرجى تسجيل الدخول مرة أخرى.</string>
+    <string name="error_not_found">لم يتم العثور على المورد.</string>
+    <string name="error_loading">فشل تحميل البيانات</string>
+    <string name="error_location">تعذر الحصول على موقعك</string>
+    <string name="error_location_disabled">خدمات الموقع معطلة</string>
+    <string name="error_no_routes">لا توجد خطوط متاحة</string>
+
+    <!-- ==================== Empty States ==================== -->
+    <string name="empty_search">ابحث عن الخطوط باسم الوجهة أو المحطة</string>
+    <string name="empty_favorites">لم تضف أي مفضلات بعد</string>
+    <string name="empty_history">سيظهر سجل رحلاتك هنا</string>
+    <string name="empty_notifications">لا توجد إشعارات</string>
+
+    <!-- ==================== Loading States ==================== -->
+    <string name="loading">جاري التحميل…</string>
+    <string name="loading_routes">جاري تحميل الخطوط…</string>
+    <string name="loading_profile">جاري تحميل المِلَفّ الشخصي…</string>
+    <string name="loading_eta">جاري حساب الوقت المتوقع…</string>
+    <string name="loading_please_wait">يرجى الانتظار…</string>
+
+    <!-- ==================== Confirmation Dialogs ==================== -->
+    <string name="confirm_logout_title">تسجيل الخروج؟</string>
+    <string name="confirm_logout_message">هل أنت متحقِّق من تسجيل الخروج؟</string>
+    <string name="confirm_delete_account_title">حذف الحساب؟</string>
+    <string name="confirm_delete_account_message">لا يمكن التراجع عن هذا الإجراء. سيتم حذف جميع بياناتك نهائيًا.</string>
+    <string name="confirm_clear_history_title">مسح السجل؟</string>
+    <string name="confirm_clear_history_message">سيتم حذف جميع عمليات البحث السابقة.</string>
+
+    <!-- ==================== Success Messages ==================== -->
+    <string name="success_generic">تم بنجاح!</string>
+    <string name="success_saved">تم الحفظ بنجاح</string>
+    <string name="success_deleted">تم الحذف بنجاح</string>
+    <string name="success_copied">تم النسخ</string>
+
+    <!-- ==================== Map ==================== -->
+    <string name="map_my_location">موقعي</string>
+    <string name="map_zoom_in">تكبير</string>
+    <string name="map_zoom_out">تصغير</string>
+    <string name="map_traffic_layer">طبقة حركة المرور</string>
+    <string name="map_satellite_view">عرض القمر الصناعي</string>
+    <string name="map_center_on_me">العودة لموقعي</string>
+
+    <!-- ==================== Rating (existing) ==================== -->
+    <string name="rating_title">قيّم رحلتك</string>
+    <string name="rating_message">كيف كانت تجربتك؟</string>
+    <string name="rating_feedback_hint">شاركنا ملاحظاتك (اختياري)</string>
+    <string name="rating_submit">إرسال التقييم</string>
+    <string name="rating_skip">تخطي</string>
+    <string name="rating_thanks">شكراً على ملاحظاتك!</string>
+
+    <!-- ==================== Offline Mode ==================== -->
+    <string name="offline_mode">أنت غير متصل</string>
+    <string name="offline_message">بعض الميزات قد تكون محدودة</string>
+    <string name="offline_cached_data">عرض البيانات المحفوظة</string>
+
+    <!-- ==================== Units & Formatting ==================== -->
+    <string name="format_km">%s كم</string>
+    <string name="format_m">%s م</string>
+    <string name="format_minutes">%d دقيقة</string>
+    <string name="format_hours_minutes">%1$d س %2$d د</string>
+    <string name="format_currency_egp">%s جنيه</string>
+
+    <!-- ==================== Accessibility ==================== -->
+    <string name="cd_back_button">رجوع</string>
+    <string name="cd_close_button">إغلاق</string>
+    <string name="cd_menu_button">فتح القائمة</string>
+    <string name="cd_search_button">بحث</string>
+    <string name="cd_favorite_button">تبديل المفضلة</string>
+    <string name="cd_location_button">موقعي</string>
+    <string name="cd_route_card">خط من %1$s إلى %2$s، %3$d دقيقة</string>
+    <string name="cd_profile_picture">صورة المِلَفّ الشخصي</string>
+    <string name="cd_loading">جاري تحميل المحتوى</string>
+    <string name="cd_rating_stars">التقييم: %s من ٥ نجوم</string>
+    <string name="cd_remove_favorite">إزالة من المفضلة</string>
+    <string name="cd_map_view">خريطة تعرض المسارات القريبة</string>
+    <string name="cd_my_location">تحديد موقعي على الخريطة</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_route_map">خريطة المسار</string>
+    <string name="cd_share_route">مشاركة المسار</string>
+    <string name="cd_favorite_route">تبديل المفضلة</string>
+
+    <!-- ==================== Misc ==================== -->
+    <string name="coming_soon">قريبًا</string>
+</resources>

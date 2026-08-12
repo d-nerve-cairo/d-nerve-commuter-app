@@ -1,0 +1,29 @@
+# Local config (API keys)
+local.properties
+
+# Build outputs
+.gradle/
+build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+
+# Signing
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug APKs
+*.apk
+
+# Heap dumps
+*.hprof
+
+# Build diagnostics
+build_diagnostics.txt
+build_output.txt
